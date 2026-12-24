@@ -30,7 +30,7 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          if grep -RIn --include='*.html' 'target="_blank"' . | grep -v 'rel="noopener"'; then
+          if grep -RIn --include='*.html' 'target="_blank"' . | grep -vE 'rel="[^"]*noopener'; then
             echo 'Every target=_blank link must include rel="noopener".' >&2
             exit 1
           fi
