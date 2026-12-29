@@ -25,3 +25,4 @@ Luego abre `http://localhost:4173/`.
 ## Publicación
 
 Cada push a `main` ejecuta `.github/workflows/deploy-pages.yml` y publica el contenido de la raíz mediante GitHub Pages.
+> **Nota:** el `.gitignore` de este repositorio sigue el estándar universal de DC-LAB, adaptado a este proyecto conservando sus reglas específicas.
